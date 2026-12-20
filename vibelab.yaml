@@ -1,0 +1,35 @@
+app:
+  id: "7721053362313068598"
+  name: Friday Night 周五舞会
+  slogan: MR 空间把周五夜舞台搬进房间，与写实小哥和搞笑奶龙共舞打拍！
+  description: >-
+    周五快乐！《Friday Night 周五舞会》是一款专为 PICO 4 Ultra 打造的混合现实（MR）空间演唱会与音乐节奏游戏。 打开应用即可在真实房间中一键落地经典的红白放射状大 X 霓虹演唱会舞台：左边是高度还原的高写实全身小哥，自带 10 段 140 BPM 上下肢联动大舞（高抬腿踏步、深蹲狂抽、查尔斯顿扭膝、太空步滑步、左右侧踢、360° 转体与开合跳）；右边是 12 骨水密骨骼动画的搞笑耍萌奶龙，上演拍肚踏步、转身扭屁股甩尾、企鹅歪头杀、DJ 搓盘打碟、单脚摇晃与 720° 晕头陀螺等 8 段魔性萌舞。 配合原版动感节拍与 4 盏 3D 评委 X 灯、动态灯光与彩带粒子，支持三档难度、15 连击 FEVER 狂热模式，以及手柄、裸手捏合和空间按钮三路打拍体验。
+  tags:
+    - vibelab_server_vibe_app_tag_casual_puzzle
+  category: game
+  icon: assets/icon.jpg
+  landscape: assets/landscape.png
+  detail_images:
+    - assets/detail-1.png
+    - assets/detail-2.png
+    - assets/detail-3.png
+    - assets/detail-4.png
+    - assets/detail-5.png
+  videos: []
+
+version:
+  name: V1.0.0
+  notes: >-
+    首个公开版 V1.0.0： 1. 混合现实空间落地经典红白放射大 X 演唱会舞台，支持真实地板平面锁定与一键归位； 2. 全身水密写实小哥 32 秒 10 段上下肢脚部联动 140 BPM 编舞； 3. 奶龙 12 骨水密骨骼动画，32 秒 8 段搞笑耍萌舞步（扭屁股甩尾、歪头杀、DJ 搓盘、晕头转圈等）； 4. 内置《周五节拍挑战》三档难度节奏玩法、4 盏 3D 评委 YES/红 X 灯效、10 路低延迟音效与三路输入（手柄、手势捏合、空间按钮）。
+
+build:
+  repo_url: https://github.com/youcanneverhacktendoyo-stack/FridayNightMR
+  repo_visibility: public
+  tech_stack: android_spatial
+  ai_tool: Cursor
+  ai_model: gemini-4-neon
+  features:
+    - mixed_reality
+    - hand_tracking
+    - controller_support
+  teammates: []
